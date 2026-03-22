@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Tableau de bord Admin</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-firestore.js"></script>
+<script src="js/script.js" defer></script>
+</head>
+<body>
+<header>📊 Gestion des demandes</header>
+<div class="container dashboard" id="box"></div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Tableau de bord Employé</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.3.3/firebase-firestore.js"></script>
+<script src="js/script.js" defer></script>
+</head>
+<body>
+<header>Bienvenue Employé</header>
+
+<div class="container">
+    <div class="info-box">
+        EHS Mères et Enfants Lalla Kheira - Mostaganem
+    </div>
+    <h3>Nouvelle demande d'absence</h3>
+
+    <input type="text" id="nom" placeholder="Nom">
+    <input type="text" id="prenom" placeholder="Prénom">
+
+    <select id="service">
+        <option value="">Service</option>
+        <option>Médecine Générale</option>
+        <option>Pédiatrie</option>
+        <option>Gynécologie</option>
+        <option>Administration</option>
+        <option>Maintenance / Technique</option>
+        <option>Infirmier / Infirmière</option>
+        <option>Nettoyage / Hygiène</option>
+    </select>
+
+    <select id="type">
+        <option value="">Type d'absence</option>
+        <option>Congé annuel</option>
+        <option>Maladie</option>
+        <option>Maternité / Paternité</option>
+        <option>Autre</option>
+    </select>
+
+    <input type="date" id="start">
+    <input type="date" id="end">
+
+    <textarea id="reason" placeholder="Motif"></textarea>
+
+    <select id="role">
+        <option value="">Rôle</option>
+        <option>Médecin</option>
+        <option>Infirmier / Infirmière</option>
+        <option>Sage-femme</option>
+        <option>Administratif</option>
+        <option>Technicien</option>
+        <option>Agent de nettoyage</option>
+    </select>
+
+    <button id="sendRequest">Envoyer la demande</button>
+</div>
+</body>
+</html>

@@ -1,0 +1,18 @@
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background:#f0f4f8; margin:0; padding:0; }
+header { background:#007bff; color:white; text-align:center; padding:1rem; font-size:1.7rem; font-weight:bold; }
+.container, .dashboard, .auth-box { max-width:450px; margin:2rem auto; background:white; padding:2rem; border-radius:10px; box-shadow:0 5px 20px rgba(0,0,0,0.1); }
+input, textarea, select, button { width:100%; margin:0.5rem 0; padding:0.6rem; border-radius:5px; border:1px solid #ccc; font-size:1rem; }
+button { background:#007bff; color:white; border:none; cursor:pointer; font-weight:bold; transition:0.3s; }
+button:hover { opacity:0.9; }
+.card { background:white; padding:1rem; border-radius:10px; box-shadow:0 3px 10px rgba(0,0,0,0.1); margin-bottom:1rem; }
+.card button { width:48%; margin-right:2%; }
+.card button:last-child { margin-right:0; background:#dc3545; }
+.info-box { text-align:center; background:#e3f2fd; padding:1rem; border-radius:10px; margin-bottom:1rem; box-shadow:0 3px 10px rgba(0,0,0,0.05); }
+/* Media Queries للشاشات الصغيرة */
+@media(max-width:600px){
+    header{font-size:1.4rem; padding:0.8rem;}
+    .container, .dashboard, .auth-box{max-width:95%; margin:1rem auto; padding:1rem;}
+    input, textarea, select, button{font-size:0.9rem; padding:0.5rem;}
+    .card button{width:100%; margin-bottom:0.5rem;}
+    .card button:last-child{margin-right:0;}
+}
